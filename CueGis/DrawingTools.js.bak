@@ -1,0 +1,125 @@
+function DrawTool(config) {
+
+   this.container = null;
+   this._layer = undefined;
+   this._defLineConfig = {
+            style : '-',
+            strokeColor : 'BLACK',
+         	draggable : false
+    };
+    this._defPolygonConfig = {
+            strokeColor : 'BLACK',
+           	draggable : false,
+			fillOpacity : 0
+    };
+    this._defCircleConfig = {
+            style : '-',
+            strokeColor : 'BLACK',
+      		draggable : false,
+			fillOpacity : 0
+    };
+	
+	this._defRectConfig = {
+            style : '-',
+            strokeColor : 'BLACK',
+        	draggable : false,
+			fillOpacity : 0
+    };
+    this._defPointConfig = {
+            style : '-',
+            strokeColor : 'BLACK',
+			fillColor : 'BLACK',
+         	draggable : false
+    };
+    for(var key in config) {
+        this[key] = config[key];
+    }
+    this.printLogs = (this.printLogs==null)?false:true;
+
+    if(this.toolType == undefined) {
+        this.toolType = "line";
+    }
+	this_ = this;
+}
+
+/**
+ * Get the HTML node associated 
+ */
+DrawTool.prototype.getTargetElement = function() {
+    return this.container;
+}
+
+/**
+ * Handler for Events from Map
+ */
+DrawTool.prototype.mapEventHandler = function(event, palletObject) {	
+
+}
+
+DrawTool.prototype.eventHandler = function(evt, elementObject) {
+
+}
+
+/**
+ * Complete event for this factory
+ */
+DrawTool.prototype.mapCompletedEvent = function(event, palletObject) {	
+    this.currentTool = null;
+}
+
+
+DrawTool.prototype.clearAll = function() { 
+   var implObject = this._cuecentGisPallet.getImplObject();
+   implObject.clearDrawElement(this);
+}
+
+DrawTool.prototype.updateTool = function(tool) {
+    this.toolType = tool;
+	var drawElement = {};
+    var cueGisPallet = this._cuecentGisPallet;
+	var implObject = this._cuecentGisPallet.getImplObject();
+    if(this.toolType == "POLYGON") {
+    	drawElement.fenceOptions = this._defPolygonConfig;
+		drawElement.fenceType = "POLYGON";
+		implObject.DrawTools(drawElement, implObject, cueGisPallet, this);
+     } else if(this.toolType == "CIRCLE") {
+        drawElement.fenceOptions = this._defCircleConfig;
+		drawElement.fenceType = "CIRCLE";
+		implObject.DrawTools(drawElement, implObject, cueGisPallet, this);
+        	
+    } else if(this.toolType == "RECTANGLE"){
+        drawElement.fenceOptions = this._defRectConfig;
+		drawElement.fenceType = "RECTANGLE";
+		implObject.DrawTools(drawElement, implObject, cueGisPallet, this);
+    } else if(this.toolType == "LINE") {
+        drawElement.fenceOptions = this._defLineConfig;
+		drawElement.fenceType = "LINE";
+		implObject.DrawTools(drawElement, implObject, cueGisPallet, this);
+    }	
+	else if(this.toolType == "POINT") {
+        fencingElement.fenceOptions = this._defPointConfig;
+		fencingElement.fenceType = "POINT";
+		implObject.DrawTools(fencingElement, implObject, cueGisPallet, this);
+    }
+}
+
+DrawTool.prototype.createLayer = function(cuecentGisPallet) {
+	this._layer = cuecentGisPallet.implObject.createFeatureContainer();
+	cuecentGisPallet.map.addLayer(this._layer);
+}
+
+DrawTool.prototype.showLayer = function() {
+	this._cuecentGisPallet.implObject.showLayer(this._layer);	
+}
+
+DrawTool.prototype.hideLayer = function() {
+	this._cuecentGisPallet.implObject.hideLayer(this._layer);	
+}
+
+DrawTool.prototype.setOpacity = function(opacity) {	
+	this._cuecentGisPallet.implObject.updateOpacity(this._layer, opacity);	
+}
+
+DrawTool.prototype.getOpacity = function() {
+	return this._cuecentGisPallet.implObject.getOpacity(this._layer);
+}

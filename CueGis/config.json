@@ -1,0 +1,80 @@
+if(!CueGis) {
+	CueGis = {};
+}
+CueGis.gisEngineUrl = "http://<IP_ADDRESS>:<PORT_NO>/CuecentGISRestService/GIS";
+CueGis.tenantID = "<TENANT_ID>";
+CueGis.isProduction = false;
+CueGis.dragListener = false;
+CueGis._configurations = {
+	"tenant1" : {		
+		"map" : "google",
+		"mapSrc" : "https://maps.googleapis.com/maps/api/js?v=3&libraries=places,geometry,drawing&callback=CueGis.googleHandler",
+		"gisEngine" : "http://<IP_ADDRESS>:<PORT_NO>/CuecentGISRestService/GIS",
+		"geocoding" : {
+			module : "Nominatim",
+			url : "http://nominatim.openstreetmap.org/search/"
+		},
+		"routing" : {
+			"module" : "OSRM",
+			"url" : "http://router.project-osrm.org/viaroute"
+		},
+		"weatherConfig" : {
+			"module" : "OpenWeatherMap",
+			"layers" : ['rain'],
+			"showLogs" : true
+		}
+	},
+	"tenant2" : {				
+		"map" : "osm",
+		"mapSrc" : "",
+		"gisEngine" : "http://<IP_ADDRESS>:<PORT_NO>/CuecentGISRestService/GIS",
+		"geocoding" : {
+			"module" : "MapQuestNominatim",
+			"url" : "https://open.mapquestapi.com/nominatim/v1/search.php",
+			"reverseGeocodeUrl" : "https://open.mapquestapi.com/nominatim/v1/reverse.php",
+			"apiKey" : "<API_KEY>"
+		},
+		"routing" : {
+			"module" : "OSRM",
+			"url" : "http://router.project-osrm.org/viaroute"
+		},
+		"weatherConfig" : {
+			"module" : "OpenWeatherMap",
+			"layers" : ['clouds'],
+			"showLogs" : true
+		}
+	},
+	"tenant3" : {
+		"map" : "cartodb",
+		"mapSrc" : "http://s.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png",
+		"gisEngine" : "http://<IP_ADDRESS>:<PORT_NO>/CuecentGISRestService/GIS",
+		"geocoding" : {
+			module : "Nominatim",
+			url : "http://nominatim.openstreetmap.org/search/"
+		},
+		"routing" : {
+			"module" : "OSRM",
+			"url" : "http://router.project-osrm.org/viaroute"
+		}
+	},
+	"tenant4" : {
+		"map" : "here",
+		"appId" : "W6itEABMdbp0aB4rgifB",
+		"appCode" : "u3Yn4mto8PpieMV9XRvqkw",
+		"gisEngine" : "http://<IP_ADDRESS>:<PORT_NO>/CuecentGISRestService/GIS",
+		"geocoding" : {
+			module : "HereGeocoder",
+			url : "http://geocoder.cit.api.here.com/6.2/geocode.json",
+			reverseUrl : "http://reverse.geocoder.cit.api.here.com/6.2/reversegeocode.json",
+			appId : "W6itEABMdbp0aB4rgifB",
+			appCode : "u3Yn4mto8PpieMV9XRvqkw"
+		},
+		"routing" : {
+			"module" : "HereRouting",
+			"appId" : "W6itEABMdbp0aB4rgifB",
+			"appCode" : "u3Yn4mto8PpieMV9XRvqkw",
+			"url" : "http://route.cit.api.here.com/routing/7.2/calculateroute.json"
+		}
+	}
+}
+CueGisInit(CueGis);

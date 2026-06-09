@@ -1,0 +1,1522 @@
+{
+	"loadconfGrid_array": null,
+	"planDetail_array": null,
+	"strOrigin_array": null,
+	"UnLoadingGrid_array": null,
+	"combo_array": [],
+	"strDemandStatus_array": null,
+	"strErrorQuery_array": null,
+	"mappedShipGrid_array": null,
+	"successMsg_array": [{
+		"strSuccessMsg": null
+	}],
+	"custContGrid_array": null,
+	"excelItemDetail_array": null,
+	"excelDetail_array": null,
+	"errorMsg_array": null,
+	"splitItenary_array": null,
+	"strItenary_array": null,
+	"gis_array": [{
+		"poiElement": [{
+			"toolTip": "Vehicle Reg No: 111/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5741673,
+			"longitude": 114.3675842
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1180/HM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.583,
+			"longitude": 114.3758621
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1197/BA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 100<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.8905563,
+			"longitude": 114.6855
+		},
+		{
+			"toolTip": "Vehicle Reg No: 120/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5831947,
+			"longitude": 114.37589
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1296/MA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 81<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.1228619,
+			"longitude": 114.48925
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1312/ML<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 95<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5568047,
+			"longitude": 114.9119453
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1314/BA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 71<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.32289,
+			"longitude": 114.96253
+		},
+		{
+			"toolTip": "Vehicle Reg No: 136/RK<BR>Journey Plan No: JP00198<BR>Origin: Muscat<BR>Destination: Nimr<BR>Provider: Mix Telematics<BR>Journey Manager: Mattar Mohammed Al Darei<BR>Contact No: 99524396<BR>Speed: 88<BR>Idle: Idle<BR>Next rest point: Nimr<BR>Driver Name: Amar<BR>Driver Contact: 9600260656<BR>Carrier Contact: OTO Saleema Khalfan Suwaid Al Musalmi<BR>Contact details: 92991044",
+			"latitude": 4.6999435,
+			"longitude": 114.0580559
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1391/ML<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.60144,
+			"longitude": 114.21469
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1401/YS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 98<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.94839,
+			"longitude": 114.7898064
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1440/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6369171,
+			"longitude": 114.0716667
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1447/BK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.7756672,
+			"longitude": 114.5535278
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1474/HK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 107<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.065834,
+			"longitude": 114.1875
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1474/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.57475,
+			"longitude": 114.3733063
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1525/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 88<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.06614,
+			"longitude": 114.42989
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1566/ML<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58289,
+			"longitude": 114.3760567
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1602/RK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.69842,
+			"longitude": 114.05503
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1611/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.66664,
+			"longitude": 114.12764
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1615/ML<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.32575,
+			"longitude": 114.51625
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1628/DK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5834713,
+			"longitude": 114.3761673
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1630/BK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 100<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.898,
+			"longitude": 114.5365562
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1677/YM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 105<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5350838,
+			"longitude": 114.90653
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1710/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.63,
+			"longitude": 114.1994171
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1714/RK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5830841,
+			"longitude": 114.3758049
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1750/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 96<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.4174175,
+			"longitude": 114.7033348
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1776/HW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5125,
+			"longitude": 114.1768341
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1812/YW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.54075,
+			"longitude": 114.88975
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1892/WK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5829449,
+			"longitude": 114.3762779
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1901/HW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.8464451,
+			"longitude": 114.47978
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1908/YS<BR>Journey Plan No: JP00197<BR>Origin: Muscat<BR>Destination: Sohar<BR>Provider: Mix Telematics<BR>Journey Manager: Mattar Mohammed Al Darei<BR>Contact No: 99524396<BR>Speed: 0<BR>Idle: <BR>Next rest point: Sohar<BR>Driver Name: Abdul<BR>Driver Contact: 9600260656<BR>Carrier Contact: OTO Saleema Khalfan Suwaid Al Musalmi<BR>Contact details: 92991044",
+			"latitude": 4.6524448,
+			"longitude": 114.096
+		},
+		{
+			"toolTip": "Vehicle Reg No: 192/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 81<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.4145565,
+			"longitude": 114.7249451
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1938/BA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6524448,
+			"longitude": 114.096
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1939/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58275,
+			"longitude": 114.3765831
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1965/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.97125,
+			"longitude": 114.2719727
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1985/HK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58314,
+			"longitude": 114.3758621
+		},
+		{
+			"toolTip": "Vehicle Reg No: 1997/BA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 87<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.0958061,
+			"longitude": 114.46578
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2023/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.583,
+			"longitude": 114.3760834
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2070/ML<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6502781,
+			"longitude": 114.1454163
+		},
+		{
+			"toolTip": "Vehicle Reg No: 214/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58275,
+			"longitude": 114.3753052
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2154/HM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 42<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6539726,
+			"longitude": 114.555
+		},
+		{
+			"toolTip": "Vehicle Reg No: 22/BK<BR>Journey Plan No: JP00211<BR>Origin: Muscat<BR>Destination: Fahud<BR>Provider: Mix Telematics<BR>Journey Manager: Said Hamuod Al Mahrazi<BR>Contact No: 91381781<BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: Fahud<BR>Driver Name: Hamad Salim<BR>Driver Contact: 99342283<BR>Carrier Contact: OTO Saleema Khalfan Suwaid Al Musalmi<BR>Contact details: 92991044",
+			"latitude": 4.3750839,
+			"longitude": 114.50986
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2218/HW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6835,
+			"longitude": 114.8201675
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2299/BK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.576973,
+			"longitude": 114.3711662
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2319/DK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.387,
+			"longitude": 114.51158
+		},
+		{
+			"toolTip": "Vehicle Reg No: 233/BA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.3748341,
+			"longitude": 114.5098343
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2380/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6445,
+			"longitude": 114.1044731
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2393/MK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.57475,
+			"longitude": 114.37339
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2424/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 88<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5871658,
+			"longitude": 114.9931946
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2427/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58325,
+			"longitude": 114.3761673
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2470/HM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.4631119,
+			"longitude": 114.1600838
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2479/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.94389,
+			"longitude": 114.24111
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2494/YM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.7120285,
+			"longitude": 114.7537231
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2523/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5831947,
+			"longitude": 114.375946
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2570/HK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 93<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.8201675,
+			"longitude": 114.5458336
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2599/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.513,
+			"longitude": 114.17675
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2605/BK<BR>Journey Plan No: JP00214<BR>Origin: Muscat<BR>Destination: Nimr<BR>Provider: Mix Telematics<BR>Journey Manager: Mattar Mohammed Al Darei<BR>Contact No: 99524396<BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: Nimr<BR>Driver Name: ALI SAID KHALFAN AL HABSI<BR>Driver Contact: 99342283<BR>Carrier Contact: OTO Saleema Khalfan Suwaid Al Musalmi<BR>Contact details: 92991044",
+			"latitude": 4.97139,
+			"longitude": 114.271862
+		},
+		{
+			"toolTip": "Vehicle Reg No: 268/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.7583065,
+			"longitude": 114.61178
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2737/HA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.9714451,
+			"longitude": 114.271946
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2756/YW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 87<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6992779,
+			"longitude": 114.569973
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2815/RK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.583,
+			"longitude": 114.3759727
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2854/HM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 81<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6794453,
+			"longitude": 114.55886
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2910/YR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.7415,
+			"longitude": 114.6415558
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2919/HK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.582695,
+			"longitude": 114.3767776
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2920/YW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6400547,
+			"longitude": 114.1195831
+		},
+		{
+			"toolTip": "Vehicle Reg No: 2996/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 68<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.7340565,
+			"longitude": 114.6853065
+		},
+		{
+			"toolTip": "Vehicle Reg No: 300/DK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5831947,
+			"longitude": 114.37589
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3025/WK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.8434448,
+			"longitude": 114.54028
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3060/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58264,
+			"longitude": 114.3759727
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3071/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58369,
+			"longitude": 114.37628
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3102/ML<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.1553612,
+			"longitude": 114.8540573
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3135/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5837231,
+			"longitude": 114.3761673
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3200/YS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 94<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.22189,
+			"longitude": 114.560112
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3282/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6525288,
+			"longitude": 114.0963058
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3289/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.8412228,
+			"longitude": 114.5419731
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3304/MK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6668339,
+			"longitude": 114.12753
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3313/HW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5825825,
+			"longitude": 114.3765
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3322/ML<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5832787,
+			"longitude": 114.3761673
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3341/AK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5832787,
+			"longitude": 114.3761673
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3363/ML<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5834446,
+			"longitude": 114.37636
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3365/ML<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.95764,
+			"longitude": 114.27453
+		},
+		{
+			"toolTip": "Vehicle Reg No: 337/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.39514,
+			"longitude": 114.521862
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3372/HW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 71<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.1910286,
+			"longitude": 114.53814
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3493/YS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.640028,
+			"longitude": 114.1196671
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3513/YR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.741888,
+			"longitude": 114.6210556
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3525/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5841675,
+			"longitude": 114.37578
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3530/MA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5830841,
+			"longitude": 114.3758621
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3602/MK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 88<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.54889,
+			"longitude": 114.9236679
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3634/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 24.1865559,
+			"longitude": 114.8780556
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3653/YM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 11<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5796947,
+			"longitude": 114.35775
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3660/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6528339,
+			"longitude": 114.0966949
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3671/HA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.9715,
+			"longitude": 114.272
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3744/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 74<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.1146946,
+			"longitude": 114.8339729
+		},
+		{
+			"toolTip": "Vehicle Reg No: 3855/DK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 13<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6723061,
+			"longitude": 114.102
+		},
+		{
+			"toolTip": "Vehicle Reg No: 39/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.8770561,
+			"longitude": 114.9182777
+		},
+		{
+			"toolTip": "Vehicle Reg No: 415/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5828342,
+			"longitude": 114.3754463
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4154/YS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 100<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.2476673,
+			"longitude": 114.91942
+		},
+		{
+			"toolTip": "Vehicle Reg No: 418/AK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58314,
+			"longitude": 114.3759727
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4222/BA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 24.1802769,
+			"longitude": 114.85625
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4288/BA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.660862,
+			"longitude": 114.11772
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4400/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.657917,
+			"longitude": 114.10428
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4473/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.2757225,
+			"longitude": 114.5465279
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4544/WK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 103<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.2115841,
+			"longitude": 114.5533066
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4549/YS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 96<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.86675,
+			"longitude": 114.60153
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4554/DS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6516953,
+			"longitude": 114.1935844
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4574/HM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5771389,
+			"longitude": 114.37114
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4636/BK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.583,
+			"longitude": 114.3760567
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4680/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.8979168,
+			"longitude": 114.2381668
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4710/RK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 92<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.0624447,
+			"longitude": 114.4250565
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4749/YM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.65289,
+			"longitude": 114.0964165
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4751/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 88<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.40564,
+			"longitude": 114.4978333
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4806/AK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 93<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5035839,
+			"longitude": 114.8587227
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4838/RK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 1<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6223335,
+			"longitude": 114.243084
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4868/YS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.65175,
+			"longitude": 114.1935
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4874/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 91<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.041,
+			"longitude": 114.80214
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4884/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5807781,
+			"longitude": 114.399334
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4901/HA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 100<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5933342,
+			"longitude": 114.4239731
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4923/RK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6397781,
+			"longitude": 114.1196671
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4950/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 88<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5590839,
+			"longitude": 114.9483337
+		},
+		{
+			"toolTip": "Vehicle Reg No: 4994/DK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5831947,
+			"longitude": 114.3756943
+		},
+		{
+			"toolTip": "Vehicle Reg No: 500/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.9237785,
+			"longitude": 114.16025
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5057/MA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 24.3862782,
+			"longitude": 114.6495552
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5070/BK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.62125,
+			"longitude": 114.1277237
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5092/ML<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5829449,
+			"longitude": 114.37578
+		},
+		{
+			"toolTip": "Vehicle Reg No: 51/ML<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6026115,
+			"longitude": 114.12186
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5100/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6520557,
+			"longitude": 114.55439
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5110/RK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5825558,
+			"longitude": 114.375946
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5111/DS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.638,
+			"longitude": 114.2079735
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5121/HM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5829449,
+			"longitude": 114.37575
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5150/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6033058,
+			"longitude": 114.8615837
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5179/HW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5828342,
+			"longitude": 114.3760834
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5214/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.9218063,
+			"longitude": 114.15889
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5229/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6260834,
+			"longitude": 114.1998062
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5255/DK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.95775,
+			"longitude": 114.2748337
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5285/AK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6558342,
+			"longitude": 114.55478
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5307/ML<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58289,
+			"longitude": 114.3759727
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5325/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 78<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.59289,
+			"longitude": 114.336834
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5329/MA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 85<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6600285,
+			"longitude": 114.5560837
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5333/YR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5831947,
+			"longitude": 114.3760834
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5335/YR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58264,
+			"longitude": 114.3765564
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5373/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.3183613,
+			"longitude": 114.0971947
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5453/MK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 84<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.2289448,
+			"longitude": 114.564724
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5502/RK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 102<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.0695839,
+			"longitude": 114.8154449
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5505/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6520824,
+			"longitude": 114.5543327
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5522/ML<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6015835,
+			"longitude": 114.236805
+		},
+		{
+			"toolTip": "Vehicle Reg No: 553/MK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.8990841,
+			"longitude": 114.03689
+		},
+		{
+			"toolTip": "Vehicle Reg No: 554/AK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 107<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.3004169,
+			"longitude": 114.22761
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5553/MA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6519451,
+			"longitude": 114.554306
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5554/HW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 81<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.1644726,
+			"longitude": 114.5176659
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5654/MA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 95<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.9159451,
+			"longitude": 114.33339
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5699/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5830841,
+			"longitude": 114.37625
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5727/HW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5830841,
+			"longitude": 114.3780556
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5767/ML<BR>Journey Plan No: JP00210<BR>Origin: Muscat<BR>Destination: Fahud<BR>Provider: Mix Telematics<BR>Journey Manager: Mattar Mohammed Al Darei<BR>Contact No: 99524396<BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: Fahud<BR>Driver Name: ALI SAID KHALFAN AL HABSI<BR>Driver Contact: 99342283<BR>Carrier Contact: OTO Saleema Khalfan Suwaid Al Musalmi<BR>Contact details: 92991044",
+			"latitude": 4.6527786,
+			"longitude": 114.09617
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5767/ML<BR>Journey Plan No: JP00217<BR>Origin: Muscat<BR>Destination: Fahud<BR>Provider: Mix Telematics<BR>Journey Manager: Mattar Mohammed Al Darei<BR>Contact No: 99524396<BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: Fahud<BR>Driver Name: shcv<BR>Driver Contact: 99342283<BR>Carrier Contact: OTO Saleema Khalfan Suwaid Al Musalmi<BR>Contact details: 92991044",
+			"latitude": 4.6527786,
+			"longitude": 114.09617
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5779/MK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 72<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5889454,
+			"longitude": 114.36286
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5807/WK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 35<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58239,
+			"longitude": 114.37925
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5815/MA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6509171,
+			"longitude": 114.0984726
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5850/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5834446,
+			"longitude": 114.3760834
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5865/MA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 90<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 24.4804173,
+			"longitude": 114.5888062
+		},
+		{
+			"toolTip": "Vehicle Reg No: 5931/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 93<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.1571674,
+			"longitude": 114.85036
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6007/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 4<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 24.01025,
+			"longitude": 114.04767
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6073/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 92<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.4177227,
+			"longitude": 114.8824463
+		},
+		{
+			"toolTip": "Vehicle Reg No: 609/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.583334,
+			"longitude": 114.3760567
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6117/HK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58294,
+			"longitude": 114.37581
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6153/HW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 67<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.9652786,
+			"longitude": 114.7840843
+		},
+		{
+			"toolTip": "Vehicle Reg No: 616/RK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 105<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5680561,
+			"longitude": 114.9520836
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6160/HK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.3204174,
+			"longitude": 114.4967232
+		},
+		{
+			"toolTip": "Vehicle Reg No: 619/YW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.9594173,
+			"longitude": 114.2748337
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6202/HW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58275,
+			"longitude": 114.37614
+		},
+		{
+			"toolTip": "Vehicle Reg No: 622/RK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.4798336,
+			"longitude": 114.28478
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6247/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 96<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.2435284,
+			"longitude": 114.9159737
+		},
+		{
+			"toolTip": "Vehicle Reg No: 625/WK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.7386112,
+			"longitude": 114.65503
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6342/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.65239,
+			"longitude": 114.09611
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6343/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.63514,
+			"longitude": 114.1208344
+		},
+		{
+			"toolTip": "Vehicle Reg No: 635/MA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.2700558,
+			"longitude": 114.09997
+		},
+		{
+			"toolTip": "Vehicle Reg No: 64/YM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.9399452,
+			"longitude": 114.1772232
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6508/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58325,
+			"longitude": 114.3762779
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6543/BK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5835285,
+			"longitude": 114.3761673
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6553/HK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 24.5105839,
+			"longitude": 114.6089172
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6571/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 24<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6001949,
+			"longitude": 114.2399178
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6604/MA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.96,
+			"longitude": 114.28103
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6621/YS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.8646946,
+			"longitude": 114.5415
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6630/MA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 4<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.97164,
+			"longitude": 114.2719727
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6680/MA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5830841,
+			"longitude": 114.3758621
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6690/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6246948,
+			"longitude": 114.2125
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6699/HW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 94<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.50325,
+			"longitude": 114.142807
+		},
+		{
+			"toolTip": "Vehicle Reg No: 67/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.7693615,
+			"longitude": 114.62075
+		},
+		{
+			"toolTip": "Vehicle Reg No: 671/YR<BR>Journey Plan No: JP00196<BR>Origin: Muscat<BR>Destination: Marmul<BR>Provider: Mix Telematics<BR>Journey Manager: Mattar Mohammed Al Darei<BR>Contact No: 99524396<BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: Marmul<BR>Driver Name: Syed<BR>Driver Contact: 9600260656<BR>Carrier Contact: OTO Saleema Khalfan Suwaid Al Musalmi<BR>Contact details: 92991044",
+			"latitude": 4.5835838,
+			"longitude": 114.37589
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6843/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5909176,
+			"longitude": 114.2025833
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6880/YM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 4<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5828056,
+			"longitude": 114.3764458
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6909/DK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5755558,
+			"longitude": 114.356472
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6919/YM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6066113,
+			"longitude": 114.2140846
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6936/HK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6565285,
+			"longitude": 114.1438065
+		},
+		{
+			"toolTip": "Vehicle Reg No: 695/MK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.7859173,
+			"longitude": 114.4728622
+		},
+		{
+			"toolTip": "Vehicle Reg No: 6973/MA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6365547,
+			"longitude": 114.1949463
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7020/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.7278061,
+			"longitude": 114.68386
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7045/YB<BR>Journey Plan No: JP00195<BR>Origin: Muscat<BR>Destination: Marmul<BR>Provider: Mix Telematics<BR>Journey Manager: Mattar Mohammed Al Darei<BR>Contact No: 99524396<BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: Marmul<BR>Driver Name: Abdul Niamath<BR>Driver Contact: 9600260656<BR>Carrier Contact: OTO Saleema Khalfan Suwaid Al Musalmi<BR>Contact details: 92991044",
+			"latitude": 4.9713058,
+			"longitude": 114.27178
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7052/MA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.31914,
+			"longitude": 114.49278
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7115/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.7696114,
+			"longitude": 114.6205826
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7135/BA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58314,
+			"longitude": 114.3760567
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7136/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6525841,
+			"longitude": 114.0965843
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7200/YR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 89<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5835838,
+			"longitude": 114.91314
+		},
+		{
+			"toolTip": "Vehicle Reg No: 722/ML<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.8438339,
+			"longitude": 114.5425835
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7222/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 1<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.478,
+			"longitude": 114.28053
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7248/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 54<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 24.10389,
+			"longitude": 114.91839
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7252/HK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.7245,
+			"longitude": 114.1967239
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7277/RK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 24.0359173,
+			"longitude": 114.01589
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7284/HK<BR>Journey Plan No: JP00213<BR>Origin: Muscat<BR>Destination: Nimr<BR>Provider: Mix Telematics<BR>Journey Manager: Mattar Mohammed Al Darei<BR>Contact No: 99524396<BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: Nimr<BR>Driver Name: ALI SAID KHALFAN AL HABSI<BR>Driver Contact: 99342283<BR>Carrier Contact: OTO Saleema Khalfan Suwaid Al Musalmi<BR>Contact details: 92991044",
+			"latitude": 4.51275,
+			"longitude": 114.176918
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7400/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.9483337,
+			"longitude": 114.2503052
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7419/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 88<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.4409714,
+			"longitude": 114.2083626
+		},
+		{
+			"toolTip": "Vehicle Reg No: 742/WB<BR>Journey Plan No: JP00209<BR>Origin: Muscat<BR>Destination: Nimr<BR>Provider: Mix Telematics<BR>Journey Manager: Said Hamuod Al Mahrazi<BR>Contact No: 91381781<BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: Nimr<BR>Driver Name: ALI SAID KHALFAN AL HABSI<BR>Driver Contact: 99342283<BR>Carrier Contact: OTO Saleema Khalfan Suwaid Al Musalmi<BR>Contact details: 92991044",
+			"latitude": 4.1860561,
+			"longitude": 114.534668
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7422/YM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6912231,
+			"longitude": 114.046917
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7462/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 95<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.04025,
+			"longitude": 114.8018341
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7491/HW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 94<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.1916676,
+			"longitude": 114.87689
+		},
+		{
+			"toolTip": "Vehicle Reg No: 75/DS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5786667,
+			"longitude": 114.36464
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7549/YR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.8960285,
+			"longitude": 114.2434731
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7558/YS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 97<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.31614,
+			"longitude": 114.602417
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7575/AK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 4<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6753616,
+			"longitude": 114.1281128
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7611/BA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6526947,
+			"longitude": 114.09611
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7682/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.7581673,
+			"longitude": 114.611557
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7683/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.66664,
+			"longitude": 114.1276665
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7700/AK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6510563,
+			"longitude": 114.098362
+		},
+		{
+			"toolTip": "Vehicle Reg No: 771/HW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5834713,
+			"longitude": 114.3761673
+		},
+		{
+			"toolTip": "Vehicle Reg No: 773/DS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 109<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.805584,
+			"longitude": 114.549778
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7814/BA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 71<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.3409729,
+			"longitude": 114.63228
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7826/YS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.2035561,
+			"longitude": 114.4734459
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7859/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 55<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.9703064,
+			"longitude": 114.27525
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7880/MK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.583,
+			"longitude": 114.37578
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7918/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58314,
+			"longitude": 114.376
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7965/HM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.583,
+			"longitude": 114.37575
+		},
+		{
+			"toolTip": "Vehicle Reg No: 7980/WK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6524448,
+			"longitude": 114.09611
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8009/ML<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 92<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.23864,
+			"longitude": 114.506
+		},
+		{
+			"toolTip": "Vehicle Reg No: 812/HK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 6<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.583334,
+			"longitude": 114.3760834
+		},
+		{
+			"toolTip": "Vehicle Reg No: 818/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.65239,
+			"longitude": 114.0960846
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8201/YM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.9237213,
+			"longitude": 114.1601677
+		},
+		{
+			"toolTip": "Vehicle Reg No: 821/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 89<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.525528,
+			"longitude": 114.5215
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8254/YW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.8426952,
+			"longitude": 114.3273621
+		},
+		{
+			"toolTip": "Vehicle Reg No: 828/YW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5829449,
+			"longitude": 114.3760567
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8282/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5829449,
+			"longitude": 114.37633
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8313/YW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 104<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.1005,
+			"longitude": 114.1853065
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8325/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.583,
+			"longitude": 114.37578
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8338/HK<BR>Journey Plan No: JP00212<BR>Origin: Muscat<BR>Destination: Marmul<BR>Provider: Mix Telematics<BR>Journey Manager: Mattar Mohammed Al Darei<BR>Contact No: 99524396<BR>Speed: 4<BR>Idle: Idle<BR>Next rest point: Marmul<BR>Driver Name: ALI SAID KHALFAN AL HABSI<BR>Driver Contact: 99342283<BR>Carrier Contact: OTO Saleema Khalfan Suwaid Al Musalmi<BR>Contact details: 92991044",
+			"latitude": 4.5443058,
+			"longitude": 114.87792
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8357/HM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.65314,
+			"longitude": 114.0963058
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8367/YS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6516953,
+			"longitude": 114.1935
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8383/YM<BR>Journey Plan No: JP00157<BR>Origin: Fahud<BR>Destination: Muscat<BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: Muscat<BR>Driver Name: Abdul Azizi Saif Masoud Al Abri<BR>Driver Contact: 99575643<BR>Carrier Contact: OTO Saleema Khalfan Suwaid Al Musalmi<BR>Contact details: 92991044",
+			"latitude": 4.6533337,
+			"longitude": 114.0965843
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8400/YS<BR>Journey Plan No: JP00215<BR>Origin: Muscat<BR>Destination: Nimr<BR>Provider: Mix Telematics<BR>Journey Manager: Mattar Mohammed Al Darei<BR>Contact No: 99524396<BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: Nimr<BR>Driver Name: ALI SAID KHALFAN AL HABSI<BR>Driver Contact: 99342283<BR>Carrier Contact: OTO Saleema Khalfan Suwaid Al Musalmi<BR>Contact details: 92991044",
+			"latitude": 4.583,
+			"longitude": 114.3761673
+		},
+		{
+			"toolTip": "Vehicle Reg No: 848/YW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 85<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6809158,
+			"longitude": 114.075222
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8505/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58289,
+			"longitude": 114.376
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8506/DS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6549454,
+			"longitude": 114.096
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8524/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 22<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.3285,
+			"longitude": 114.50025
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8595/YW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6866951,
+			"longitude": 114.9795
+		},
+		{
+			"toolTip": "Vehicle Reg No: 86/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 101<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.774,
+			"longitude": 114.55361
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8695/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.9715,
+			"longitude": 114.27225
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8774/YS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6553612,
+			"longitude": 114.1153336
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8826/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 92<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.1303062,
+			"longitude": 114.494194
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8833/YM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 1<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.890667,
+			"longitude": 114.26586
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8878/YR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6982784,
+			"longitude": 114.05522
+		},
+		{
+			"toolTip": "Vehicle Reg No: 8884/YS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 85<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.0929451,
+			"longitude": 114.4622231
+		},
+		{
+			"toolTip": "Vehicle Reg No: 889/YM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5830269,
+			"longitude": 114.3759727
+		},
+		{
+			"toolTip": "Vehicle Reg No: 906/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6399174,
+			"longitude": 114.1197777
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9100/WB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.603,
+			"longitude": 114.86111
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9117/HK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5834446,
+			"longitude": 114.3761673
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9125/ML<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 94<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.11886,
+			"longitude": 114.8363342
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9144/MA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5831947,
+			"longitude": 114.3758621
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9202/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 2<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5832787,
+			"longitude": 114.3760834
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9229/YS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.4202213,
+			"longitude": 114.11986
+		},
+		{
+			"toolTip": "Vehicle Reg No: 930/MK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 90<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.700695,
+			"longitude": 114.5705833
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9300/YS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 96<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6623058,
+			"longitude": 114.67625
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9308/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58264,
+			"longitude": 114.37578
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9353/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6539173,
+			"longitude": 114.11503
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9355/YR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5783062,
+			"longitude": 114.3560562
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9366/YW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 95<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.8269157,
+			"longitude": 114.1696663
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9379/MD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 54<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6539173,
+			"longitude": 114.1400566
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9432/RK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 72<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5521946,
+			"longitude": 114.293
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9453/ML<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.7766953,
+			"longitude": 114.6275826
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9453/YW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.51275,
+			"longitude": 114.17697
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9466/YW<BR>Journey Plan No: JP00216<BR>Origin: Muscat<BR>Destination: Nimr<BR>Provider: Mix Telematics<BR>Journey Manager: Mattar Mohammed Al Darei<BR>Contact No: 99524396<BR>Speed: 0<BR>Idle: <BR>Next rest point: Nimr<BR>Driver Name: shcv<BR>Driver Contact: 99342283<BR>Carrier Contact: OTO Saleema Khalfan Suwaid Al Musalmi<BR>Contact details: 92991044",
+			"latitude": 4.3764172,
+			"longitude": 114.10317
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9496/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5806675,
+			"longitude": 114.36717
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9507/MR<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 82<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.3907223,
+			"longitude": 114.6334724
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9521/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.513834,
+			"longitude": 114.2209167
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9536/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.583,
+			"longitude": 114.3762779
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9539/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5832787,
+			"longitude": 114.3758049
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9544/AK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6014729,
+			"longitude": 114.2368622
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9569/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6469727,
+			"longitude": 114.1235
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9742/YB<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 95<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.81589,
+			"longitude": 114.1985
+		},
+		{
+			"toolTip": "Vehicle Reg No: 975/DK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.4527225,
+			"longitude": 114.79339
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9780/BK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.6713047,
+			"longitude": 114.1450844
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9818/HM<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.3743324,
+			"longitude": 114.5107231
+		},
+		{
+			"toolTip": "Vehicle Reg No: 982/BA<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 19<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.9579449,
+			"longitude": 114.2745552
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9888/WK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.4867229,
+			"longitude": 114.26164
+		},
+		{
+			"toolTip": "Vehicle Reg No: 989/WK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.9480839,
+			"longitude": 114.24989
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9924/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5137787,
+			"longitude": 114.22117
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9925/YD<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Over speeding<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5135,
+			"longitude": 114.2208061
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9933/HW<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: <BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.58264,
+			"longitude": 114.3760834
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9980/MK<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.5741673,
+			"longitude": 114.3685837
+		},
+		{
+			"toolTip": "Vehicle Reg No: 9990/DS<BR>Journey Plan No: <BR>Origin: <BR>Destination: <BR>Provider: Mix Telematics<BR>Journey Manager: <BR>Contact No: <BR>Speed: 0<BR>Idle: Idle<BR>Next rest point: <BR>Driver Name: <BR>Driver Contact: <BR>Carrier Contact: <BR>Contact details: ",
+			"latitude": 4.929306,
+			"longitude": 114.1712227
+		}]
+	}],
+	"actDetail_array": null,
+	"grid_array": [],
+	"VehDetail_array": null,
+	"UtilDtlGrid_array": null,
+	"getDetailsGrid_array": null,
+	"strFailureMsg": null,
+	"strSuccessQuery_array": [{
+		"strSuccessMsg": null
+	}],
+	"ShipmentDet_array": null,
+	"strPriority_array": null,
+	"strReportInFile_array": null,
+	"LoadSummaryGrid_array": null,
+	"strSuccessMsg": null,
+	"strDestination_array": null,
+	"svg_svgdata": null,
+	"svg_array": [],
+	"LoadLegDtlGrid_array": null,
+	"bulkRequest_array": null,
+	"itemdetailsGrid_array": null,
+	"searchGrid_array": null,
+	"hdrcache": [{
+		"hdnAuthToken": "33b08276-c94d-4029-abed-e5ffdb12f4d8"
+	}],
+	"unmappedShipGrid_array": null,
+	"refGrid_array": null
+}

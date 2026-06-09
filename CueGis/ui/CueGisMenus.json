@@ -1,0 +1,422 @@
+if(!CueGis){
+	var CueGis = {};
+}
+
+// Starting of UI Config Object
+// Add the events attached to the element drawn via CuecentGISPallet
+
+CueGis.uiConfig = {
+	"title" : "CueGis Menus",
+	"items" : [{
+		"name": "Tools",
+		"icon": "",
+		"id": "CueGis_Pallete_Tools",
+		"description": "",
+		"toolTip": "Clear Selection",
+		"leaf": false,
+		"childrens": [{
+			"name": "Toogle Hand",
+			"icon": "CueGis/icons/clear.png",
+			"id": "CueGis_Pallete_Tools_Clear",
+			"description": "",
+			"toolTip": "Clear selection",
+			"leaf": true,
+			"callBack" : "CueGis.Pallete.impl.clearSelection"
+		},{
+			"name" : "Clear All",
+			"icon" : "CueGis/icons/clearAll.png",
+			"id" : "CueGis_Pallete_Tools_ClearAll",
+			"description" : "",
+			"toolTip" : "Clear All elements in Map",
+			"leaf" : true,
+			"callBack" : "CueGis.Pallete.impl.clearAll"			
+		},{
+			"name" : "Zoom",
+			"icon" : "CueGis/icons/zoom.png",
+			"id" : "CueGis_Pallete_Zoom_Select",
+			"description" : "",
+			"toolTip" : "Select a rectangular area and zoom",
+			"leaf" : true,
+			"callBack" : "CueGis.Pallete.impl.zoom"
+		}]
+	
+	}, {
+		"name": "Map",
+		"icon": "",
+		"id": "CueGis_Pallete_MapType",
+		"description": "",
+		"toolTip": "Change MapType",
+		"leaf": false,
+		"childrens": [{
+			"name": "Road",
+			"icon": "CueGis/icons/road.png",
+			"id": "CueGis_Pallete_MapType_ROADMAP",
+			"description": "",
+			"toolTip": "Switch to RoadMap",
+			"leaf": true,
+			"callBack" : "CueGis.Pallete.impl.changeMapType"
+		},
+		{
+			"name": "Satellite",
+			"icon": "CueGis/icons/satellite.png",
+			"id": "CueGis_Pallete_MapType_SATELLITE",
+			"description": "",
+			"toolTip": "Switch to Satellite Map",
+			"leaf": true,
+			"callBack" : "CueGis.Pallete.impl.changeMapType"
+		},
+		{
+			"name": "Terrain",
+			"icon": "CueGis/icons/terrain.png",
+			"id": "CueGis_Pallete_MapType_TERRAIN",
+			"description": "",
+			"toolTip": "Switch to Terrain Map",
+			"leaf": true,
+			"callBack" : "CueGis.Pallete.impl.changeMapType"
+		},
+		{
+			"name": "Hybrid",
+			"icon": "CueGis/icons/hybrid.png",
+			"id": "CueGis_Pallete_MapType_HYBRID",
+			"description": "",
+			"toolTip": "Switch to Hybrid Map",
+			"leaf": true,
+			"callBack" : "CueGis.Pallete.impl.changeMapType"
+		}]
+	}, {
+		"name": "GEO",
+		"icon": "",
+		"id": "CueGis_Pallete_Geo",
+		"description": "",
+		"toolTip": "Geo",
+		"leaf": false,
+		"childrens": [{
+			"name" : "LatLng",
+			"icon" : "CueGis/icons/geoLatLng.png",
+			"id" : "CueGis_Pallete_Geo_getLatLng",
+			"description" : "",
+			"toolTip" : "Add a POI in the location",
+			"leaf" : true,
+			"callBack" : "getLatLng"			
+		}, {
+			"name" : "Address",
+			"icon" : "CueGis/icons/geoAddrs.png",
+			"id" : "CueGis_Pallete_Geo_Address",
+			"description" : "",
+			"toolTip" : "Add a POI in the location",
+			"leaf" : true,
+			"callBack" : "getAddress"			
+		}]
+	
+	}, {
+		"name" : "Fence",
+		"icon" : "",
+		"id" : "CueGis_Pallete_Fence",
+		"description" : "",
+		"toolTip" : "Create Fence",
+		"fenceEvents" : {
+			"rightclick" : "saveFence",
+			"click" : function(){
+				//console.log("CLICK");
+				//console.log(arguments);
+			},
+			"dblclick" : function(){
+				//console.log("DBL CLICK");
+				//console.log(arguments);
+			},
+			"mouseover" : function(){
+				//console.log("MOUSE OVER");
+				//console.log(arguments);
+			},
+			"mouseout" : function(){
+				//console.log("MOUSE OUT");
+				//console.log(arguments);
+			}
+		}, 
+		"childrens" : [{
+			"name" : "Polygon",
+			"icon" : "CueGis/icons/polygon.png",
+			"id" : "CueGis_Pallete_Fence_Polygon",
+			"description" : "",
+			"toolTip" : "Create Polygon Fence",
+			"leaf" : true,
+			"callBack" : "CueGis.Pallete.impl.addFence"
+		}, {
+			"name" : "Circle",
+			"icon" : "CueGis/icons/circle.png",
+			"id" : "CueGis_Pallete_Fence_Circle",
+			"description" : "",
+			"toolTip" : "Create Circle Fence",
+			"leaf" : true,
+			"callBack" : "CueGis.Pallete.impl.addFence"
+		}, {
+			"name" : "Rectangle",
+			"icon" : "CueGis/icons/rectangle.png",
+			"id" : "CueGis_Pallete_Fence_Rectangle",
+			"description" : "",
+			"toolTip" : "Create Fence",
+			"leaf" : true,
+			"callBack" : "CueGis.Pallete.impl.addFence"
+		}]	
+	}, {
+		"name" : "POI",
+		"icon" : "",
+		"id" : "CueGis_Pallete_POI",
+		"description" : "",
+		"toolTip" : "Create POI",
+		"leaf" : false,
+		"poiEvents" : {
+			"rightclick" : "savePOI",
+			"click" : function(){
+				//console.log("CLICK");
+				//console.log(arguments);
+			},
+			"dblclick" : function(){
+				//console.log("DBL CLICK");
+				//console.log(arguments);
+			},
+			"mouseover" : function(evt, marker, poiEle, gisPallet){
+				//console.log("MOUSE OVER");
+				//console.log(arguments);
+				//gisPallet.focus(marker);
+			},
+			"mouseout" : function(evt, marker, poiEle, gisPallet){
+				//console.log("MOUSE OUT");
+				//console.log(arguments);
+				//gisPallet.unfocus(marker);
+			},
+			"drag" : function() {
+				//console.log("Dragging");
+			}			
+		}, 
+		"clusterEvents"  : {
+			"click"	: function(evt, members) {
+				var message = [];
+				for(var i=0;i<members.length; i++) {
+					var member = members[i];
+					message.push(member._toolTip);					
+				}
+				Ext.Msg.alert("Click", message.join(","));
+			},
+			"rightclick" : function(evt, members) {
+				var message = [];
+				for(var i=0;i<members.length; i++) {
+					var member = members[i];
+					message.push(member._toolTip);					
+				}
+				Ext.Msg.alert("Right Click", message.join(","));
+			},
+			"dblclick" : function(evt, members) {
+				var message = [];
+				for(var i=0;i<members.length; i++) {
+					var member = members[i];
+					message.push(member._toolTip);					
+				}
+				Ext.Msg.alert("Dbl Click", message.join(","));
+			},
+			"mouseover" : function(evt, members, member){				
+				ClusterViewer.show({
+					evt : evt,
+					members : members,
+					parent : member
+				});				
+			},
+			"mouseout" : function(evt, members, member){
+				//ClusterViewer.hide();
+			}
+		},
+		"childrens" : [{
+			"name" : "Restaurant",
+			"icon" : "CueGis/icons/res.png",
+			"highlightIcon" : "CueGis/icons/res_Select.png",
+			"id" : "CueGis_Pallete_POI_Restaurant",
+			"description" : "",
+			"toolTip" : "Create a Restaurant POI",
+			"leaf" : true,
+			"callBack" : "CueGis.Pallete.impl.addPOI"
+		},{
+			"name" : "Petrol Bank",
+			"icon" : "CueGis/icons/petrolBank.png",
+			"highlightIcon" : "CueGis/icons/petrolBank_Select.png",
+			"id" : "CueGis_Pallete_POI_PetrolBank",
+			"description" : "",
+			"toolTip" : "Create a Petrol bank POI",
+			"leaf" : true,
+			"callBack" : "CueGis.Pallete.impl.addPOI"
+		}]	
+	},{
+		"name": "Load",
+		"icon": "",
+		"id": "CueGis_Pallete_Load",
+		"description": "",
+		"toolTip": "Load Elements",
+		"leaf": false,
+		"childrens": [{
+			"name": "Fence",
+			"icon": "CueGis/icons/fence.png",
+			"id": "CueGis_Pallete_Load_FENCE",
+			"description": "",
+			"toolTip": "Load Fence",
+			"leaf": true,
+			"callBack" : "loadFence"
+		},
+		{
+			"name": "POI",
+			"icon": "CueGis/icons/poi.png",
+			"id": "CueGis_Pallete_Load_POI",
+			"description": "",
+			"toolTip": "Load POI",
+			"leaf": true,
+			"callBack" : "loadPOI"
+		},{
+			"name": "Tracking Element",
+			"icon": "CueGis/icons/trackingElement.png",
+			"id": "CueGis_Pallete_Load_TrackingElement",
+			"description": "",
+			"toolTip": "Load Tracking Element",
+			"leaf": true,
+			"callBack" : "loadTrackingElement"
+		},{
+			"name": "Tracking Element With Route",
+			"icon": "CueGis/icons/trackingElementWithRoute.png",
+			"id": "CueGis_Pallete_Load_TrackingElementWithRoute",
+			"description": "",
+			"toolTip": "Load Tracking Element with route",
+			"leaf": true,
+			"callBack" : "loadTrackingElementWithRoute"
+		}]
+	}, {
+		"name" : "Search",
+		"icon" : "",
+		"id" : "CueGis_Pallete_Search",
+		"description" : "",
+		"toolTip" : "Find Events",
+		"leaf" : false,	
+		"childrens" : [{
+			"name" : "Search Vehicles",
+			"icon" : "CueGis/icons/find.png",
+			"id" : "CueGis_Pallete_Search_TrackingElements",
+			"description" : "",
+			"toolTip" : "Find Tracking Elements in the area",
+			"leaf" : true,
+			"callBack" : "CueGis.Pallete.impl.find",		
+			"findEvents" : {
+				"click" : "getTrackingElementId"
+			},
+			"trackingElementEvents" :{
+				"click" : "showEventProperties"
+			}
+		},
+		{
+			"name" : "Distance",
+			"icon" : "CueGis/icons/DistanceElement.png",
+			"id" : "CueGis_Pallete_Others_distanceElement",
+			"description" : "To get the distance of the selected points",
+			"toolTip" : "Find Distance",
+			"leaf" : true,
+			"events" : {
+				"rightclick" : "getDistance",				
+				"mouseover" : function() {
+					//console.log("Mouse Over a distance element");
+				},
+				"mouseout" : function() {
+					//console.log("Mouse Out a distance element");
+				}
+			},
+			"callBack" : "showMeasureToolMenu"
+		},
+		{
+			"name" : "FreeHandRectangle",
+			"icon" : "CueGis/icons/FreeHandRectangle.png",
+			"id" : "CueGis_Pallete_Search_FreeHandRectangle",
+			"description" : "To draw the rectangle without predefined points",
+			"toolTip" : " Draw FreeHandRectangle",
+			"leaf" : true,
+			"events" : {			
+				"rightclick" : function() {
+					arguments[2].removeFence(arguments[1]);
+				},
+				"click" : function(){
+					console.log("CLICK");				
+				},
+				"dblclick" : function(){
+					console.log("DBL CLICK");				
+				},
+				"mouseover" : function(){
+					console.log("MOUSE OVER");				
+				},
+				"mouseout" : function(){
+					console.log("MOUSE OUT");					
+				}		
+			}
+		}
+		]	
+	}, {
+		"name" : "Buffer",
+		"icon" : "",
+		"id" : "CueGis_Pallete_Buffer",
+		"description" : "",
+		"toolTip" : "Create Buffer",
+		"leaf" : false,	
+		"childrens" : [{
+			"name" : "LineBuffer",
+			"icon" : "CueGis/icons/lineBuffer.png",
+			"id" : "CueGis_Pallete_Buffer_LineBuffer",
+			"description" : "",
+			"toolTip" : "Line Buffer",
+			"leaf" : true,
+			"callBack" : "CueGis.Pallete.impl.addLineBuffer"
+		}]	
+	}, {
+		"name" : "Others",
+		"icon" : "",
+		"id" : "CueGis_Pallete_Others",
+		"description" : "",
+		"toolTip" : "Others",
+		"leaf" : false,	
+		"childrens" : [{
+			"name" : "Settings",
+			"icon" : "CueGis/icons/settings.png",
+			"id" : "CueGis_Pallete_Others_Settings",
+			"description" : "",
+			"toolTip" : "Settings",
+			"leaf" : true,
+			"callBack" : "showSettings"
+		}, {
+			"name" : "Route",
+			"icon" : "CueGis/icons/routeElement.png",
+			"id" : "CueGis_Pallete_Others_routeElement",
+			"description" : "",
+			"toolTip" : "Find/Draw Route",
+			"leaf" : true,
+			"callBack" : "showRouteMenu"
+		}, {
+			"namer" : "Fit",
+			"icon" : "CueGis/icons/fit.png",
+			"id" : "CueGis_Pallete_Others_Fit",
+			"description" : "",
+			"toolTip" : "Fit View",
+			"leaf" : true,
+			"callBack" : "fitView"
+		},
+		{
+			
+			"name" : "Drawing",
+			"icon" : "CueGis/icons/draw.png",
+			"id" : "CueGis_Others_Draw_Tools",
+			"description" : "",
+			"toolTip" : "Drawing Tool",
+			"leaf" : true,
+			"callBack" : "showDraw",
+			
+		}, {
+			"name" : "Weather",
+			"icon" : "CueGis/icons/weather.png",
+			"id" : "CueGis_Others_Draw_Weather",
+			"description" : "",
+			"toolTip" : "Toogle Weather",
+			"leaf" : true,
+			"callBack" : "showWeather"			
+		}]	
+	}]
+};
